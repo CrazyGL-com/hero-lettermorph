@@ -1,0 +1,13 @@
+crazygl-hero[data-crazygl="lettermorph"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="lettermorph"] .crazygl-lm-h { display: inline-flex; letter-spacing: 0.02em; line-height: 1; }
+/* Each cell is a grid that stacks every layer in a single "stack" area.
+   Invisible `.crazygl-lm-pad` spans hold every character that will ever
+   occupy this cell across the whole phrase list, so the cell width is
+   the max across all phrases — kerning never snaps between hold/morph. */
+crazygl-hero[data-crazygl="lettermorph"] .crazygl-lm-cell { display: inline-grid; grid-template-areas: "stack"; align-items: center; justify-items: center; height: 1em; }
+crazygl-hero[data-crazygl="lettermorph"] .crazygl-lm-a,
+crazygl-hero[data-crazygl="lettermorph"] .crazygl-lm-b,
+crazygl-hero[data-crazygl="lettermorph"] .crazygl-lm-pad { grid-area: stack; display: inline-block; white-space: pre; }
+crazygl-hero[data-crazygl="lettermorph"] .crazygl-lm-a,
+crazygl-hero[data-crazygl="lettermorph"] .crazygl-lm-b { will-change: opacity, transform, filter; }
+crazygl-hero[data-crazygl="lettermorph"] .crazygl-lm-pad { visibility: hidden; pointer-events: none; }

@@ -1,0 +1,156 @@
+{
+  "name": "Letter Morph",
+  "slug": "lettermorph",
+  "version": 1,
+  "description": "Heading where each letter cross-fades and morphs through the next phrase \u2014 letters that match stay, letters that don't blur-swap.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "morph",
+    "letter",
+    "transition",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": true,
+  "dateCreated": 1780617600000,
+  "poster": "/images/heroes/lettermorph.png",
+  "install": {
+    "package": "@crazygl/hero-lettermorph"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": false,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": false,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "none"
+    ],
+    "interactivity": "none"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "phrases",
+            "label": "Phrases (one per line)",
+            "type": "textarea",
+            "default": "STORY\nSPACE\nSOUND\nSHAPE"
+          }
+        ]
+      },
+      {
+        "label": "Timing",
+        "fields": [
+          {
+            "id": "holdDuration",
+            "label": "Hold (ms)",
+            "type": "slider",
+            "default": 1500,
+            "min": 200,
+            "max": 5000,
+            "step": 50,
+            "unit": "ms"
+          },
+          {
+            "id": "morphDuration",
+            "label": "Morph (ms)",
+            "type": "slider",
+            "default": 700,
+            "min": 120,
+            "max": 2000,
+            "step": 20,
+            "unit": "ms"
+          },
+          {
+            "id": "perLetterStagger",
+            "label": "Per-letter stagger (ms)",
+            "type": "slider",
+            "default": 60,
+            "min": 0,
+            "max": 300,
+            "step": 5,
+            "unit": "ms"
+          },
+          {
+            "id": "blurAmount",
+            "label": "Blur during morph",
+            "type": "slider",
+            "default": 10,
+            "min": 0,
+            "max": 30,
+            "step": 1,
+            "unit": "px"
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "textColor",
+            "label": "Text colour",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "fontSize",
+            "label": "Font size",
+            "type": "slider",
+            "default": 180,
+            "min": 32,
+            "max": 320,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "Inter"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Weight",
+            "type": "slider",
+            "default": 800,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0a0c14"
+          }
+        ]
+      }
+    ]
+  }
+}
